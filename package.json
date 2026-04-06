@@ -1,6 +1,6 @@
 {
   "name": "@mukiwu/hyday-channel",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Claude Code channel server for Hyday — bridges note and journal events to Claude Code sessions",
   "type": "module",
   "bin": {

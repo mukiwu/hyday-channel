@@ -61,6 +61,8 @@ const mcp = new Server(
       '- For reading events: Only reply if you have a genuinely useful insight. Most of the time, stay silent.',
       '- ALWAYS use the reply tool to respond. The user CANNOT see your terminal output.',
       '- If you do not call the reply tool, your response is invisible.',
+      '- Reply in plain markdown ONLY. Do NOT use render_widget, YAML blocks, or custom component syntax.',
+      '- Use standard markdown: headings, bold, lists, code blocks, tables. The reply is rendered as markdown in a chat bubble.',
     ].join('\n'),
   },
 )
