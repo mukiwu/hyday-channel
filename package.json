@@ -1,0 +1,33 @@
+{
+  "name": "@mukiwu/hyday-channel",
+  "version": "0.2.1",
+  "description": "Claude Code channel server for Hyday — bridges note and journal events to Claude Code sessions",
+  "type": "module",
+  "bin": {
+    "hyday-channel": "hyday-channel.ts"
+  },
+  "files": [
+    "hyday-channel.ts"
+  ],
+  "keywords": [
+    "claude-code",
+    "channel",
+    "mcp",
+    "hyday",
+    "journal",
+    "notes"
+  ],
+  "author": "MUKi WU",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mukiwu/hyday.git"
+  },
+  "engines": {
+    "bun": ">=1.0.0",
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}

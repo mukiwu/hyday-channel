@@ -1,0 +1,21 @@
+{
+  "name": "hyday",
+  "description": "Channel server for Hyday — bridges note and journal events to Claude Code sessions. When users read or write in their Hyday note-taking app, events are pushed to Claude Code for real-time analysis and response.",
+  "version": "0.2.1",
+  "author": {
+    "name": "MUKi WU",
+    "url": "https://muki.tw"
+  },
+  "homepage": "https://hyday.web.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mukiwu/hyday-channel"
+  },
+  "license": "MIT",
+  "keywords": [
+    "channel",
+    "notes",
+    "journal",
+    "hyday"
+  ]
+}

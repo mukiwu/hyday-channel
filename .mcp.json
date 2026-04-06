@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hyday": {
+      "command": "bun",
+      "args": ["hyday-channel.ts"]
+    }
+  }
+}
